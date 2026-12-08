@@ -1,0 +1,21 @@
+employee_id,employee_name,department,job_title,assigned_role,account_status
+E1001,Alex Morgan,Treasury,Treasury Analyst,Treasury_User,Active
+E1002,Jordan Lee,Treasury,Treasury Manager,Treasury_Manager,Active
+E1003,Taylor Smith,Finance,Financial Analyst,Finance_User,Active
+E1004,Casey Brown,IT,IT Administrator,IT_Admin,Active
+E1005,Riley Davis,Security,Security Analyst,Security_Analyst,Active
+E1006,Morgan Wilson,Operations,Operations Analyst,Operations_User,Active
+E1007,Jamie Taylor,Finance,Finance Manager,Finance_Manager,Active
+E1008,Avery Thomas,IT,Help Desk Analyst,Helpdesk_User,Active
+E1009,Cameron White,Treasury,Treasury Analyst,Treasury_User,Active
+E1010,Drew Martin,Security,Security Analyst,Security_Analyst,Active
+E1011,Quinn Harris,Operations,Operations Manager,Operations_Manager,Active
+E1012,Reese Clark,IT,IT Administrator,IT_Admin,Active
+E1013,Skyler Lewis,Finance,Financial Analyst,Finance_User,Active
+E1014,Parker Walker,Treasury,Treasury Manager,Treasury_Manager,Active
+E1015,Rowan Hall,Operations,Operations Analyst,Operations_User,Active
+E1016,Emerson Young,IT,Help Desk Analyst,Helpdesk_User,Active
+E1017,Finley King,Security,Security Manager,Security_Manager,Active
+E1018,Dakota Scott,Finance,Finance Manager,Finance_Manager,Active
+E1019,Harper Green,Treasury,Treasury Analyst,Treasury_User,Inactive
+E1020,Logan Adams,Operations,Operations Analyst,Operations_User,Active
