@@ -19,3 +19,22 @@ E1017,Finley King,Security,Security Manager,Security_Manager,Active
 E1018,Dakota Scott,Finance,Finance Manager,Finance_Manager,Active
 E1019,Harper Green,Treasury,Treasury Analyst,Treasury_User,Inactive
 E1020,Logan Adams,Operations,Operations Analyst,Operations_User,Active
+
+role,permission
+Treasury_User,Treasury_Read
+Treasury_Manager,Treasury_Read
+Treasury_Manager,Treasury_Approve
+Finance_User,Finance_Read
+Finance_Manager,Finance_Read
+Finance_Manager,Finance_Approve
+Operations_User,Operations_Read
+Operations_Manager,Operations_Read
+Operations_Manager,Operations_Approve
+Helpdesk_User,User_Support
+IT_Admin,User_Administration
+IT_Admin,System_Configuration
+Security_Analyst,Security_Log_Read
+Security_Analyst,Incident_Investigation
+Security_Manager,Security_Log_Read
+Security_Manager,Incident_Investigation
+Security_Manager,Security_Approval
